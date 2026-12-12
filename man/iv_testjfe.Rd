@@ -89,7 +89,7 @@ Values above 1 relax this to \verb{phi(p) = delta_0 + delta_1 p + delta_2 p^2 + 
 restriction on judge residuals under the richer fit. Only binary
 treatment is supported when \code{basis_order > 1}. The slope-bounded
 moment-inequality component of the FLL test is not implemented in
-v0.1.0 (deferred to v0.2.0).}
+this version (planned for v0.2.0).}
 
 \item{parallel}{Logical. Run bootstrap replications in parallel on
 POSIX systems via \link[parallel:mclapply]{parallel::mclapply}. Default \code{TRUE}.}
@@ -135,8 +135,8 @@ the test as estimated regressors. At modest per-judge sample sizes
 \verb{hat p_j} compresses the distribution of the test statistic below
 the asymptotic chi-squared reference, producing a test that is
 mildly conservative at nominal 5 percent. Empirical size at
-\code{K = 20}, \code{N = 3000} is 1.5 percent under the asymptotic method
-and 2.5 percent under the bootstrap. Both methods sharpen toward
+\code{K = 20}, \code{N = 3000} is 3.9 percent under the asymptotic method
+and 4.3 percent under the bootstrap. Both methods sharpen toward
 nominal as \code{n_j} grows. The bootstrap is recommended for
 publication-grade p-values at modest \code{n_j}.
 
@@ -179,8 +179,8 @@ of Local Average Treatment Effects. \emph{Econometrica}, 62(2), 467-475.
 \code{\link[=iv_mw]{iv_mw()}} for the conditional version with covariates, and
 \code{\link[=iv_check]{iv_check()}} for a one-shot wrapper that runs all applicable tests.
 
-Other iv_tests: 
-\code{\link{iv_kitagawa}()},
-\code{\link{iv_mw}()}
+Other iv_tests:
+\code{\link[=iv_kitagawa]{iv_kitagawa()}},
+\code{\link[=iv_mw]{iv_mw()}}
 }
 \concept{iv_tests}

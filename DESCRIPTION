@@ -1,6 +1,6 @@
 Package: ivcheck
 Title: Tests for Instrumental Variable Validity
-Version: 0.1.2
+Version: 0.1.3
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com", role = c("aut", "cre"))
 Description: Implements tests for the identifying assumptions of
@@ -16,7 +16,6 @@ Depends: R (>= 4.1.0)
 License: MIT + file LICENSE
 Encoding: UTF-8
 Language: en-US
-RoxygenNote: 7.3.3
 Imports: cli (>= 3.6.0), stats, parallel
 Suggests: testthat (>= 3.0.0), fixest, ivreg, modelsummary, broom,
         spelling, knitr, rmarkdown
@@ -26,9 +25,10 @@ URL: https://charlescoverdale.github.io/ivcheck/,
 BugReports: https://github.com/charlescoverdale/ivcheck/issues
 LazyData: true
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-05-30 07:55:28 UTC; charlescoverdale
+Packaged: 2026-12-08 15:25:45 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-05-30 08:10:08 UTC
+Date/Publication: 2026-12-12 12:10:08 UTC

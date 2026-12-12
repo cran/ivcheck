@@ -30,7 +30,7 @@
 #'   restriction on judge residuals under the richer fit. Only binary
 #'   treatment is supported when `basis_order > 1`. The slope-bounded
 #'   moment-inequality component of the FLL test is not implemented in
-#'   v0.1.0 (deferred to v0.2.0).
+#'   this version (planned for v0.2.0).
 #'
 #' @return An object of class `iv_test`; see [iv_kitagawa] for element
 #'   descriptions. Additional elements:
@@ -63,8 +63,8 @@
 #' `hat p_j` compresses the distribution of the test statistic below
 #' the asymptotic chi-squared reference, producing a test that is
 #' mildly conservative at nominal 5 percent. Empirical size at
-#' `K = 20`, `N = 3000` is 1.5 percent under the asymptotic method
-#' and 2.5 percent under the bootstrap. Both methods sharpen toward
+#' `K = 20`, `N = 3000` is 3.9 percent under the asymptotic method
+#' and 4.3 percent under the bootstrap. Both methods sharpen toward
 #' nominal as `n_j` grows. The bootstrap is recommended for
 #' publication-grade p-values at modest `n_j`.
 #'
@@ -192,7 +192,7 @@ iv_testjfe.default <- function(object, d, z, x = NULL, n_boot = 1000,
   }, numeric(1))
   if (basis_order > 1L && M > 1L) {
     cli::cli_abort(c(
-      "{.arg basis_order > 1} is only supported for binary treatment in v0.1.0.",
+      "{.arg basis_order > 1} is only supported for binary treatment.",
       i = "Multivalued D with polynomial basis requires a tensor-product basis (planned v0.2.0)."
     ))
   }

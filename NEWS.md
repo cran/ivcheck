@@ -1,3 +1,36 @@
+# ivcheck 0.1.3
+
+* `iv_check()` on a binary-treatment IV model with more than one exogenous
+  control stopped with "Could not detect an applicable IV-validity test ...
+  The model does not appear to be an IV model, or the treatment is not
+  binary", which was wrong on both counts. The model is a supported IV fit;
+  its tests were skipped because Kitagawa is unconditional and the
+  conditional Mourifie-Wan path takes one control. The error now says so,
+  names the number of controls, and gives the workaround. A model that is
+  not an IV fit, or whose treatment is not binary, gets its own reason
+  rather than a guess between the two.
+
+* Printed p-values from the bootstrap tests no longer show `p = 0` when no
+  replication reaches the observed statistic. A bootstrap p-value is the
+  share of replications at or above the statistic, so zero only bounds it
+  below `1 / n_boot`; it now prints as, for example, `p < 0.001`. The
+  stored `p_value` is unchanged.
+
+* Messages and help text no longer cite the package version they were
+  written for ("not yet supported in v0.1.2", "v0.1.0 supports ...",
+  "expected for the v0.1.0 stub"). Each said the limit belonged to an
+  older release when it still applies to this one.
+
+* `print.iv_check()` and `print.iv_test()` showed each statistic and
+  p-value as a quoted string
+  (`stat = "5.25", p = "0"`), because they were formatted to text and then
+  styled as values. They print as plain numbers again.
+
+* The `iv_testjfe()` help page understated the test's empirical size at
+  `K = 20`, `N = 3000`. It is 3.9 percent with the asymptotic reference
+  and 4.3 percent with the bootstrap, not 1.5 and 2.5 percent, so the test
+  is closer to its nominal 5 percent than the page said.
+
 # ivcheck 0.1.2
 
 ## Bug fix (behaviour change)
